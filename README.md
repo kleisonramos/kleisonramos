@@ -1,36 +1,62 @@
-# Olá! Sou Kleison Ramos Litieri 👋
+# 👋 Olá! Eu sou o Kleison Ramos Litieri
 
-Sou formado em Sistemas de Informação e construí minha trajetória profissional na área de Tecnologia da Informação, com experiências e estudos em diferentes áreas.
+**"Código limpo, dados íntegros e processos seguros"** unindo experiência sólida em infraestrutura e governança com desenvolvimento de software.
 
-Ao longo da minha carreira, tive contato com administração de bancos de dados, infraestrutura de TI, virtualização de servidores, soluções de backup e proteção de dados pessoais, incluindo atuação como DPO (Encarregado de Proteção de Dados Pessoais).
+## 🚀 Sobre Mim
 
-Também busquei ampliar minha formação por meio de duas pós-graduações: Administração e Gerência de Banco de Dados e Qualidade e Gestão de Processos.
+Sou um **Desenvolvedor Full Stack em transição de carreira**, graduado em Sistemas de Informação e com pós-graduações em **Administração de Banco de Dados** e **Qualidade e Gestão de Processos**. 
 
-Atualmente, estou direcionando meus estudos para o desenvolvimento de software. Tenho aprendido HTML, CSS e JavaScript, além de Git e GitHub. Meu objetivo é desenvolver minhas habilidades na prática, criar projetos e ampliar minhas possibilidades profissionais na área de desenvolvimento.
+Ao longo da minha trajetória na área de TI, atuei com bancos de dados (SQL), Business Intelligence, virtualização (VMware), backup (Veeam) e proteção de dados como **DPO (LGPD)**. Hoje, direciono essa bagagem para construir **aplicações web seguras, resilientes e auditáveis**, do frontend ao backend.
 
-## Conhecimentos e áreas de atuação
-- **Banco de Dados:** administração de bancos de dados e SQL.
-- **BI:** Business Intelligence.
-- **Proteção de Dados:** LGPD e atuação como DPO.
-- **Virtualização:** VMware vSphere.
-- **Backup:** Veeam Backup.
-- **Gestão:** qualidade e melhoria de processos.
+## 💻 Tech Stack
 
-## Tecnologias em desenvolvimento
-- HTML
-- CSS
-- JavaScript
-- Git
-- GitHub
+### Frontend
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
 
-## Formação acadêmica
-- Graduação em Sistemas de Informação.
-- Pós-graduação em Administração e Gerência de Banco de Dados.
-- Pós-graduação em Qualidade e Gestão de Processos.
+### Backend & Banco de Dados
+![Node.js](https://shields.io)
+![SQL](https://shields.io)
+![SQLite](https://shields.io)
 
-## Um pouco sobre este espaço
-Criei este GitHub para organizar meus estudos, compartilhar projetos e registrar minha evolução no desenvolvimento de software.
+### Ferramentas, Infra & Governança
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VMware](https://shields.io)
+![LGPD & DPO](https://shields.io)
 
-Acredito que a melhor maneira de aprender é colocando o conhecimento em prática. Por isso, este espaço também será utilizado para experimentar tecnologias, desenvolver soluções e compartilhar um pouco do que venho aprendendo ao longo dessa jornada.
+## 🎯 O Que Eu Faço
 
-Seja bem-vindo!
+✅ Desenvolvimento de **interfaces web responsivas** com HTML5, CSS3 e JavaScript
+
+✅ Construção de **APIs e regras de negócio** com Node.js
+
+✅ Modelagem e administração de **bancos de dados relacionais (SQL)**
+
+✅ Implementação de **segurança, rastreabilidade e conformidade com a LGPD** nos sistemas
+
+✅ Melhoria contínua e qualidade de processos aplicados ao ciclo de software
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://vercel.app)
+![Top Languages](https://vercel.app)
+
+## 🔗 Conecte-se Comigo
+
+Sempre aberto para colaborações, trocas de experiência sobre tecnologia e novas oportunidades!
+
+- 💼 [LinkedIn](https://linkedin.com)
+- 🌐 [Portfólio](https://github.io)
+- 📧 Email: kleisonfreelancer@gmail.com
+
+## 💡 Filosofia & Formação
+
+Acredito que programar vai além de escrever código: é resolver problemas reais com segurança, qualidade e foco no usuário.
+
+* 🎓 **Pós-graduação em Administração e Gerência de Banco de Dados**
+* 🎓 **Pós-graduação em Qualidade e Gestão de Processos**
+* 🎓 **Graduação em Sistemas de Informação**
+
+⭐ Se gostou de algum projeto, fique à vontade para explorar os repositórios e deixar uma estrela!
