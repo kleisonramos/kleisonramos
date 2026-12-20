@@ -1,16 +1,14 @@
-
 # 👋 Olá! Sou Kleison Ramos Litieri
 
-### Desenvolvedor Full Stack | JavaScript • Node.js • Python • SQL
-### Sistemas Corporativos | Banco de Dados | Segurança da Informação | Ex-DPO (LGPD)
+### Profissional de TI | Desenvolvimento de Software | Bancos de Dados | Segurança da Informação
 
-**18+ anos de experiência em Tecnologia da Informação, transformando necessidades de negócio em soluções tecnológicas.**
+**Mais de 18 anos de experiência em Tecnologia da Informação, transformando necessidades de negócio em soluções tecnológicas.**
 
 Minha trajetória profissional foi construída em ambientes corporativos que exigem confiabilidade, integridade de dados, segurança da informação e continuidade operacional.
 
-Durante quase 19 anos na Unimed Além Paraíba, atuei com sistemas corporativos, administração de bancos de dados, SQL avançado, infraestrutura, virtualização, Business Intelligence e sustentação de sistemas críticos.
+Durante quase 19 anos na Unimed Além Paraíba, atuei com sistemas corporativos, administração de bancos de dados, SQL, infraestrutura, virtualização, Business Intelligence e sustentação de sistemas críticos.
 
-Entre 2021 e 2024, também atuei como Encarregado de Proteção de Dados (DPO), liderando a implantação do programa de conformidade com a LGPD, governança de privacidade e proteção de dados sensíveis.
+Entre 2021 e 2024, também atuei como Encarregado de Proteção de Dados (DPO), participando da implantação do programa de conformidade com a LGPD, governança de privacidade e proteção de dados pessoais.
 
 Em 2026, ampliei minha atuação para o desenvolvimento de aplicações web e automação de processos empresariais, incluindo integração com ERP e bancos de dados corporativos.
 
@@ -34,47 +32,50 @@ Atualmente, direciono minha carreira para Engenharia de Software e Desenvolvimen
 
 ## 🧭 Experiência Profissional
 
-### 💻 Desenvolvimento de Software | Freelance / Projetos
-**Dezembro de 2026 – Atual**
+### 💻 Desenvolvimento de Software | Projetos Independentes
 
-Desenvolvimento de soluções web Full Stack e projetos independentes, com foco em aplicações, integração de dados e segurança da informação.
+Desenvolvimento de soluções web e projetos práticos, com foco em aplicações, integração de dados e automação de processos.
 
 - Desenvolvimento de aplicações web interativas e responsivas.
-- Construção e integração de APIs RESTful.
+- Construção e integração de APIs REST.
 - Integração com bancos de dados relacionais.
 - Validação de dados e tratamento de erros.
-- Aplicação de práticas de Privacy by Design.
-- Versionamento de código com Git/GitHub.
+- Aplicação de conceitos de segurança da informação.
+- Versionamento de código com Git e GitHub.
 
-### 🏢 Armazém ZR | Analista Administrativo & Desenvolvedor de Automação Web
+### 🏢 Desenvolvimento de Automação Web | Projeto Empresarial
+
 **Março de 2026 – Novembro de 2026**
 
-Atuação híbrida, integrando processos administrativos e financeiros ao desenvolvimento de soluções tecnológicas internas.
+Desenvolvimento independente de uma solução tecnológica para automatização de processos administrativos e financeiros de uma empresa.
 
 **Principais entregas:**
 
 - Desenvolvimento de aplicação web utilizando Python, Flask, HTML5, CSS3 e Jinja2.
-- Integração com banco de dados Firebird do ERP corporativo.
+- Integração com banco de dados Firebird de um ERP corporativo.
 - Utilização de SQLite para armazenamento local.
-- Automação de processos de extração e cruzamento de dados, reduzindo atividades que demandavam dias ou semanas para poucos minutos.
+- Automação de extração e cruzamento de dados.
 - Desenvolvimento de módulos de apuração de margens de lucro.
 - Controle de empréstimos de mercadorias entre filiais.
-- Importação e conferência de planilhas Excel (XLSX).
-- Estruturação de controles gerenciais financeiros e de estoque.
+- Geração e exportação de relatórios em Excel (XLSX) e PDF.
+- Estruturação de controles gerenciais financeiros e operacionais.
 
 ### 🏥 Unimed Além Paraíba | Analista de Sistemas
-**Janeiro de 2008 – Novembro de 2026**
+
+**Dezembro de 2005 – Junho de 2024**
 
 Atuação em sistemas corporativos, bancos de dados, infraestrutura e sustentação tecnológica de uma operadora de saúde.
 
 **Sistemas e Banco de Dados**
+
 - Análise, suporte e sustentação de sistemas corporativos.
-- Administração de bancos de dados relacionais (DBA).
-- Extração, manipulação e modelagem de dados utilizando SQL avançado.
+- Administração de bancos de dados relacionais.
+- Extração, manipulação e modelagem de dados utilizando SQL.
 - Monitoramento de performance, manutenção de índices e integridade de bases.
 - Análise de requisitos, homologação e validação de sistemas.
 
 **Infraestrutura e Continuidade Operacional**
+
 - Administração de ambientes VMware e Windows Server.
 - Gerenciamento de backup e recuperação de desastres com Veeam.
 - Suporte técnico especializado N2/N3.
@@ -82,14 +83,16 @@ Atuação em sistemas corporativos, bancos de dados, infraestrutura e sustentaç
 - Diagnóstico de incidentes de infraestrutura, redes e aplicações.
 
 **Business Intelligence e Saúde Suplementar**
+
 - Estruturação de indicadores operacionais e assistenciais (KPIs).
 - Apoio às áreas de auditoria, faturamento e regulação.
 - Conhecimento de padrões TISS e regulamentação da ANS.
 
 ### 🔐 Unimed Além Paraíba | Encarregado de Proteção de Dados (DPO)
+
 **Janeiro de 2021 – Junho de 2024**
 
-Atuação na estruturação e liderança da governança de privacidade e proteção de dados pessoais no setor de saúde suplementar.
+Atuação na estruturação da governança de privacidade e proteção de dados pessoais no setor de saúde suplementar.
 
 **Principais realizações:**
 
@@ -103,7 +106,8 @@ Atuação na estruturação e liderança da governança de privacidade e proteç
 - Aplicação de controles RBAC, segregação de acessos e minimização de dados.
 - Integração entre áreas de negócio, jurídico, auditoria e tecnologia.
 
-### 🖥️ Supermercado Mais por Menos | Suporte Técnico de TI & Automação Comercial
+### 🖥️ Supermercado Mais por Menos | Suporte Técnico de TI e Automação Comercial
+
 **Junho de 2010 – Junho de 2012**
 
 Atuação em período noturno e plantões sob demanda, paralelamente à trajetória profissional na área de TI.
@@ -139,19 +143,16 @@ Atuação em período noturno e plantões sob demanda, paralelamente à trajetó
 ### 🗄️ Banco de Dados
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Firebird-BD1E24?style=for-the-badge" alt="Firebird"/>
-  <img src="https://img.shields.io/badge/Teradata-F37440?style=for-the-badge" alt="Teradata"/>
 </p>
 
-### 🔧 Ferramentas e DevOps
+### 🔧 Ferramentas e Desenvolvimento
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 </p>
 
@@ -163,7 +164,6 @@ Atuação em período noturno e plantões sob demanda, paralelamente à trajetó
   <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server"/>
   <img src="https://img.shields.io/badge/Kaspersky-006D5B?style=for-the-badge" alt="Kaspersky"/>
   <img src="https://img.shields.io/badge/LGPD-006B5B?style=for-the-badge" alt="LGPD"/>
-  <img src="https://img.shields.io/badge/DPO-34495E?style=for-the-badge" alt="DPO"/>
 </p>
 
 ---
@@ -171,13 +171,15 @@ Atuação em período noturno e plantões sob demanda, paralelamente à trajetó
 ## 🏗️ Projetos em Destaque
 
 ### 🛡️ MedAudit LGPD
-**Plataforma Full Stack de Regulação Assistencial e Governança de Dados**
+
+**Plataforma de Regulação Assistencial e Governança de Dados**
 
 [![MedAudit](https://img.shields.io/badge/VER_PROJETO-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/kleisonramos/medaudit-lgpd)
 
 Projeto que integra conceitos de regulação assistencial, proteção de dados sensíveis e segurança de aplicações.
 
 **Engenharia aplicada:**
+
 - API REST com Node.js e Express.
 - Controle de acesso baseado em papéis (RBAC).
 - Mascaramento de dados sensíveis no servidor.
@@ -186,16 +188,19 @@ Projeto que integra conceitos de regulação assistencial, proteção de dados s
 - Conceitos de Privacy by Design e Need-to-Know.
 - Contexto regulatório ANS/TISS.
 
-### 🏢 Automação de Processos | Armazém ZR
+### 🏢 Automação de Processos Empresariais
 
-Desenvolvimento de aplicação web interna integrada ao ERP corporativo, utilizando Python, Flask, Firebird e SQLite.
+Desenvolvimento de aplicação web interna integrada a um ERP corporativo, utilizando Python, Flask, Firebird e SQLite.
 
 **Resultados e funcionalidades:**
-- Redução de processos manuais de dias ou semanas para poucos minutos.
-- Automação de relatórios financeiros.
+
+- Automação de processos de extração e cruzamento de dados.
+- Geração de relatórios financeiros.
 - Apuração de margens de lucro.
 - Controle de movimentações entre filiais.
-- Importação e conferência de planilhas XLSX.
+- Exportação de relatórios em Excel e PDF.
+
+*Projeto desenvolvido em ambiente empresarial. Dados e informações identificáveis foram omitidos nesta apresentação.*
 
 ### 🌐 Portfólio Profissional
 
@@ -224,26 +229,43 @@ Apresentação da trajetória profissional e dos projetos de desenvolvimento web
 
 ---
 
+
 ## 🎓 Formação Acadêmica
 
-**Centro Universitário Presidente Antônio Carlos (UNIPAC)**
+
+**Universidade Universitário Presidente Antônio Carlos (UNIPAC)**
 - Bacharelado em Sistemas de Informação | 2003–2007.
 
-**CES-JF – Centro de Ensino Superior de Juiz de Fora**
-- Pós-graduação em Administração de Banco de Dados (DBA) | 2009–2011.
+
+**Pós-graduação**
+
+
+**Centro de Ensino Superior de Juiz de Fora (CES / JF)**
+- Pós-graduação em Administração em Banco de Dados | 2011
+
+
+**Faculdade Unimed**
+- Pós-graduação em Práticas de Gestão em Cooperativas de Saúde, enfoque RN 507 | 2023
+
+
 
 ### Formação Complementar
 
-**Faculdade Unimed**
-- Práticas de Gestão em Cooperativas de Saúde com Enfoque na RN 507 | 2021–2023.
+**DevClub**
+
+- Formação Full Stack | Em andamento.
 
 ---
 
-## 📜 Certificações e Cursos
+
+## 📜 Cursos e Estudos Complementares
 
 - Claude Code in Action.
+- Lógica de Programação 
 - HTML.
 - CSS Intermediário.
+- Git & Github
+- JavaScript e | Em andamento.
 
 ---
 
